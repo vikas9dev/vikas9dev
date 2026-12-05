@@ -54,9 +54,9 @@
 
   ### ✨ [NoteSynth](https://github.com/vikas9dev/NoteSynth)
 
-  AI-powered tool that transforms Udemy course captions into well-structured markdown notes using Google's Gemini API.
+  Download Udemy course and YouTube video/playlist captions as clean Markdown — free, no API key. Optional AI study notes with Claude (Claude Code CLI or API), Groq or Gemini. Self-host with Docker; your cookie and keys stay in your browser.
 
-  **Tech Stack:** Next.js • TypeScript • Docker • Gemini API
+  **Tech Stack:** Next.js • React • TypeScript • Tailwind CSS • Docker • Claude / Groq / Gemini
 
   <div align="left">
 
