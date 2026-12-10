@@ -187,6 +187,12 @@
 
   ---
 
+  ### 🧰 Others
+
+  📈 [IPO Tracker](https://github.com/vikas9dev/ipo-tracker) — Static IPO tracker: scheduled GitHub Actions scrape, data branch as state, GitHub Pages deploy, zero dependencies
+
+  ---
+
   ## 🎓 Certifications
 
   <p align="center">                                                                                                                                                                                                                                                                      
